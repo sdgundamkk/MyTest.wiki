@@ -1,7 +1,3 @@
-'
-    #! usr/bin/python
-    # coding=utf-8
-
     def counterExample():
         from collections import Counter
         c = Counter()

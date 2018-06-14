@@ -18,7 +18,7 @@
         """
         # id list, Used to hold assigned id, to avoid be repeated
         thIDList = []
-    def __init__(self, function, name, **args):
+        def __init__(self, function, name, **args):
             threading.Thread.__init__(self, name=name)
 
             self.id = random.randrange(1E6)

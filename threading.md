@@ -1,8 +1,7 @@
-'
-    import threading
-    import ctypes
-    import random
-    from multiprocessing.dummy import Pool as ThreadPool
+    import threading  
+    import ctypes  
+    import random  
+    from multiprocessing.dummy import Pool as ThreadPool  
     import traceback
 
     class Threads(threading.Thread):
